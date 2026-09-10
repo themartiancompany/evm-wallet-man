@@ -66,8 +66,20 @@ install-man:
 
 	$(INSTALL_DIR) \
 	  "$(MAN_DIR)/man1"
+	for _file in $(MAN_FILES); do \
+	  _file_name="$${_file%*.1.rst}"; \
 	rst2man \
 	  "$(_PROJECT_NPM).1.rst" \
-	  "$(MAN_DIR)/man1/$(_PROJECT_NPM).1"
+	  "$(MAN_DIR)/man1/$${_file_name}.1"; \
+	done;
+
+uninstall-man:
+
+	for _file in $(MAN_FILES); do \
+	  _file_name="$${_file%*.1.rst}"; \
+	  rm \
+	    "$(MAN_DIR)/man1/$${_file_name}.1"; \
+	done;
+	
 
 .PHONY: install install-doc install-man
