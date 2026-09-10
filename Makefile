@@ -24,15 +24,17 @@
 #    along with this program.
 #    If not, see <https://www.gnu.org/licenses/>.
 
+_VERSION ?= insert.version.here
 _PROJECT=evm-wallet
 _PROJECT_NPM=$(_PROJECT).js
+_NPM ?= true
 PREFIX ?= /usr/local
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 DATA_DIR=$(DESTDIR)$(PREFIX)/share/$(_PROJECT)
 MAN_DIR?=$(DESTDIR)$(PREFIX)/share/man
 
 MAN_FILES=\
-  $(wildcard *1.rst)
+  $(wildcard *.1.rst)
 
 DOCS_FILES=\
   $(wildcard *.md)
@@ -49,6 +51,38 @@ _INSTALL_DIR=\
 
 all:
 
+build-man:
+
+	mkdir \
+	  -p \
+	  "build"
+	cp \
+	  "variables.rst" \
+	  "build"
+	sed \
+	  "s/insert.version.here/$(_VERSION)/g" \
+	  -i \
+	  "build/variables.rst"; \
+	if [[ "$(_NPM)" == "true" ]]; then \
+	  sed \
+	    "s/$(_PROJECT)/$(_PROJECT_NPM)/g" \
+	    "$(_PROJECT).1.rst" > \
+	    "build/$(_PROJECT_NPM).1.rst"; \
+	  rst2man \
+	    "build/$(_PROJECT_NPM).1.rst" \
+	    "build/$(_PROJECT_NPM).1"; \
+	  rm \
+	  "build/$(_PROJECT_NPM).1.rst"; \
+	fi
+	for _file in $(MAN_FILES); do \
+	  _program="$( \
+	    basename \
+	      "$${_file%%*.1.rst}")"; \
+	  rst2man \
+	    "$${_file}" \
+	    "build/$${_program}.1"; \
+	done
+	
 install: install-doc install-man
 
 install-doc:
@@ -64,14 +98,17 @@ install-doc:
 
 install-man:
 
-	$(INSTALL_DIR) \
-	  "$(MAN_DIR)/man1"
-	for _file in $(MAN_FILES); do \
-	  _file_name="$${_file%*.1.rst}"; \
-	rst2man \
-	  "$(_PROJECT_NPM).1.rst" \
-	  "$(MAN_DIR)/man1/$${_file_name}.1"; \
-	done;
+	if [[ ! -d "build" ]]; then \
+	  make \
+	    build-man; \
+	fi
+	cd \
+	  "build"; \
+	for _file in "./"*; do \
+	  $(_INSTALL_FILE) \
+	    "$${_file}" \
+	    "$(MAN_DIR)/man1/$${_file}"; \
+	done
 
 uninstall-man:
 
