@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ===========
 ether2wei
@@ -42,7 +45,7 @@ Ethers to Wei
 Synopsis
 ========
 
-ether2wei *[options]* *ether-amount*
+:command:`ether2wei` *[options]* *ether-amount*
 
 
 Description
@@ -54,9 +57,19 @@ Converts a given input ether amount to wei.
 Options
 ========
 
--h                      This message.
--c                      Enable color output
--v                      Enable verbose output
+-h
+
+  This message.
+
+
+-c
+
+  Enable color output.
+
+
+-v
+
+  Enable verbose output
 
 
 Bugs
@@ -74,7 +87,7 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-wallet
-* mkseed
+:man:`evm-wallet`
+:man:`mkseed`
 
 .. include:: variables.rst

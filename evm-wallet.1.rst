@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ================
 evm-wallet
@@ -42,7 +45,7 @@ Ethereum Virtual Machine (EVM) compatible networks' wallet
 Synopsis
 ========
 
-evm-wallet *[options]* *command* *[command-args]*
+:command:`evm-wallet` *[options]* *command* *[command-args]*
 
 
 Description
@@ -55,19 +58,19 @@ networks' cryptocurrency wallet.
 Commands
 =========
 
-* get  *wallet-name*  *key*
+* :subcommand:`get`  *wallet-name*  *key*
 
   Retrieves information about specific items of single wallets.
 
-* set *wallet-name* *key* *value*
+* :subcommand:`set` *wallet-name* *key* *value*
 
   Sets information about specific items of single wallets.
 
-* list *filter*
+* :subcommand:`list` *filter*
 
   Display contacts information for wallest respecting the filter.
 
-* send *address* *amount*
+* :subcommand:`send` *address* *amount*
 
   Sends balance to an address.
 
@@ -75,15 +78,15 @@ Commands
 Get and set arguments
 =======================
 
-* address
+* *address*
 
   Returns wallet address.
 
-* balance
+* *balance*
 
   Returns balance for the wallet.
 
-* seed
+* *seed*
 
   Returns wallet seed phrase.
 
@@ -91,7 +94,7 @@ Get and set arguments
 List arguments
 =================
 
-* filter
+* *filter*
 
   Restrict the listing to wallets respecting the filter.
   It can be a regex.
@@ -101,74 +104,120 @@ Networks
 =========
 
 All those supported by
-'evm-chains-info' as
+:command:`evm-chains-info` as
 well as direct RPC addresses.
 
 
 Options
 ========
 
--u measure-unit, --measure-unit measure-unit             Measure unit for the transaction
-                                                         value. It can be 'ether' or 'wei'
+-u measure-unit, --measure-unit measure-unit
 
--l balance-lifespan, --balance-lifespan seconds          Maximum threshold in seconds
-                                                         from now after which to consider
-                                                         balance to be outdated.
+  Measure unit for the transaction
+  value. It can be *ether* or *wei*.
 
--a, --all-networks                                       Operation valid for all available
-                                                         networks.
--P tasks-parallel, --tasks-parallel integer              Tasks to perform in parallel.
+
+-l balance-lifespan, --balance-lifespan seconds
+
+  Maximum threshold in seconds
+  from now after which to consider
+  balance to be outdated.
+
+
+-a, --all-networks
+
+  Operation valid for all available
+  networks.
+
+
+-P tasks-parallel, --tasks-parallel integer
+
+  Tasks to perform in parallel.
 
 
 List options
 ==============
 
--o output-type, --output-type output-type                Output type for the list option.
-                                                         It can be 'name', 'address',
-                                                         'fingerprint'.
+-o output-type, --output-type output-type
+
+  Output type for the list option.
+  It can be *name*, *address*,
+  *fingerprint*.
 
 
 Network options
 ================
 
--n network, --network network                            EVM network name. Accepted values
-                                                         are all those supported by
-                                                         evm-chains-info and RPC addresses.
+-n network, --network network
 
--S rpc-selection, --rpc-selection rpc-selection          RPC selection method.
+  EVM network name. Accepted values
+  are all those supported by
+  :command:`evm-chains-info` and
+  RPC addresses.
 
--E explorer-selection, --explorer-selection criterion    Network explorer selection method.
-                                                         See 'evm-chains-info' manual page for
-                                                         details.
 
--r retries-max, --retries-max retries-max                Maximum number of retries before
-                                                         failing.
+-S rpc-selection, --rpc-selection rpc-selection
+
+  RPC selection method.
+
+-E explorer-selection, --explorer-selection criterion
+
+  Network explorer selection method.
+  See :command:`evm-chains-info` manual page for
+  details.
+
+-r retries-max, --retries-max retries-max
+
+  Maximum number of retries before
+  failing.
 
 
 Credentials options
 =====================
 
--w wallet-path, --wallet-path wallet-path                Wallet path.
+-w wallet-path, --wallet-path wallet-path
 
--p wallet-password, --wallet-password wallet-password    Wallet password.
+  Wallet path.
 
--s wallet-seed, --wallet-seed wallet-seed                Wallet seed path.
 
--k api-key, --api-key api-key                            Etherscan-like service key.
+-p wallet-password, --wallet-password wallet-password
 
--Q <y/n>, --qr-support <y/n>                             Quantum-resistant ciphers
-                                                         support.
+  Wallet password.
+
+
+-s wallet-seed, --wallet-seed wallet-seed
+
+  Wallet seed path.
+
+
+-k api-key, --api-key api-key
+
+  Etherscan-like service key.
+
+
+-Q <y/n>, --qr-support <y/n>
+
+  Quantum-resistant ciphers
+  support.
 
 
 Application options
 =====================
 
--h, --help                                               This message.
+-h, --help
 
--c, --color                                              Enable color output. Only in the
-                                                         Bash implementation.
+  Displays help.
 
--v, --verbose                                            Enable verbose output
+
+-c, --color
+
+  Enable color output. Only in the
+  Bash implementation.
+
+
+-v, --verbose
+
+  Enable verbose output.
 
 
 Bugs
@@ -186,14 +235,14 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* eoa-fingerprint
-* erc20-token-send
-* gas-transfer
-* mkseed
-* ether2wei
-* evm-chains-info
-* evm-chains-explorers
-* evm-contract-call
-* key-gen
+:man:`eoa-fingerprint`
+:man:`erc20-token-send`
+:man:`gas-transfer`
+:man:`mkseed`
+:man:`ether2wei`
+:man:`evm-chains-info`
+:man:`evm-chains-explorers`
+:man:`evm-contract-call`
+:man:`key-gen`
 
 .. include:: variables.rst

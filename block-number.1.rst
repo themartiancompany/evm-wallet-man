@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ==============
 block-number
@@ -42,7 +45,7 @@ The current block number
 Synopsis
 ========
 
-block-number *quiet* *network* (*api-key-path* *output-file* *retries-max* *call-timeout*)
+:command:`block-number` *quiet* *network* (*api-key-path* *output-file* *retries-max* *call-timeout*)
 
 
 Description
@@ -104,9 +107,12 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* erc20-token-send
-* evm-wallet
-* gas-transfer
-* mkseed
+:man:`erc20-token-send`
+
+:man:`evm-wallet`
+
+:man:`gas-transfer`
+
+:man:`mkseed`
 
 .. include:: variables.rst

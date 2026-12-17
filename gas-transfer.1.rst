@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ============
 gas-transfer
@@ -42,7 +45,7 @@ Gas transfer utility
 Synopsis
 ========
 
-gas-transfer *quiet* *wallet-seed-path* *target-address* *amount* (*network* *api-key-path* *measure-unit* *call-timeout*)
+:command:`gas-transfer` *quiet* *wallet-seed-path* *target-address* *amount* (*network* *api-key-path* *measure-unit* *call-timeout*)
 
 
 Description
@@ -113,7 +116,8 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-wallet
-* mkseed
+:man:`evm-wallet`
+:man:`mkseed`
+
 
 .. include:: variables.rst

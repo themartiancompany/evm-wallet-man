@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 =======
 mkseed
@@ -46,15 +49,26 @@ mkseed *[options]* *out_file*
 
 Description
 ===========
+
 Generates a twelve words seed phrase.
 
 
 Options
 ========
 
--h                      This message.
--c                      Enable color output
--v                      Enable verbose output
+-h
+
+  Displays help.
+
+
+-c
+
+  Enable color output.
+
+
+-v
+
+  Enable verbose output.
 
 
 Bugs
@@ -72,7 +86,7 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-wallet
-* ether2wei
+:man:`evm-wallet`
+:man:`ether2wei`
 
 .. include:: variables.rst
