@@ -31,6 +31,10 @@
 EVM Wallet manual pages
 ==============================================================================
 
+
+GNU Bash implementation manual
+==================================
+
 .. [1]  |evm-wallet|_
 
         Ethereum Virtual Machine (EVM) compatible
@@ -44,42 +48,68 @@ EVM Wallet manual pages
 
 .. [3]  |eoa-fingerprint|_
 
+        Returns the EOA fingerprint of a seed (the address)",
+
+
+.. [4]  |ether2wei|_
+
+        Converts a given input ether amount to wei.
+
+
+.. [5]  |gas-transfer|_
+
+        Transfer gas from an address to another.
+
+
+.. [6]  |mkseed|_
+
+        Generates a standard twelve words seed phrase.
+
+
+Javascript implementation manual
+==================================
+
+.. [1]  |evm-wallet|_
+
+        Ethereum Virtual Machine (EVM) compatible
+        networks' cryptocurrency wallet.
+
+
+.. [2]  |block-number|_
+
         Returns current block number for a blockchain network.
 
-.. [2]  |ur-package-info|_
 
-        Command to retrieve various
-        informations about a package published on the
-        user repository.
+.. [3]  |eoa-fingerprint|_
 
-
-.. [3]  |ur-packages|_
-
-        User Repository packages' list management
+        Returns the EOA fingerprint of a seed (the address)",
 
 
-.. [4]  |ur-publishers|_
+.. [4]  |ether2wei|_
 
-        Command through which
-        users can update and retrieve the list of the
-        user repository publishers and register themselves
-        as publishers.
+        Converts a given input ether amount to wei.
 
 
-.. [5]  |ur-purchase|_
+.. [5]  |gas-transfer|_
 
-        Command to make and manage purchases of applications
-        of other media on the application store.
-
-
-.. [6]  |pub|_
-
-        Reference program to publish application packages
-        on the Ur.
+        Transfer gas from an address to another.
 
 
 See also
 ============
+
+.. [5]  |evm-chains-info|_
+
+        Used to retrieve information about blockchain
+        networks.
+
+.. [5]  |evm-chains-info|_
+
+        Transfer gas from an address to another.
+
+.. [7]  `LibEVM documentation`_
+
+        Library used by the wallet.
 
 .. [7]  `Ur documentation`_
 
