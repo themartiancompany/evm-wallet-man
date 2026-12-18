@@ -88,6 +88,7 @@ See also
 ========
 
 :man:`evm-wallet`
+
 :man:`mkseed`
 
 .. include:: variables.rst

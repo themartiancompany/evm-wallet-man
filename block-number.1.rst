@@ -111,8 +111,24 @@ See also
 
 :man:`evm-wallet`
 
+  Ethereum Virtual Machine (EVM) compatible
+  networks' cryptocurrency wallet.
+
+
+:man:`ether2wei`
+
+  Converts a given input ether amount to wei.
+
+
 :man:`gas-transfer`
 
+  Transfer gas from an address to another.
+
+
 :man:`mkseed`
+
+  Generates a twelve words BIP-39 seed phrase using
+  Ethers.
+
 
 .. include:: variables.rst

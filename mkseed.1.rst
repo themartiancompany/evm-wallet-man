@@ -50,7 +50,8 @@ mkseed *[options]* *out_file*
 Description
 ===========
 
-Generates a twelve words seed phrase.
+Generates a twelve words BIP-39 seed phrase using
+Ethers.
 
 
 Options
@@ -87,6 +88,11 @@ See also
 ========
 
 :man:`evm-wallet`
+
+  Ethereum Virtual Machine (EVM) compatible
+  networks' cryptocurrency wallet.
+
+
 :man:`ether2wei`
 
 .. include:: variables.rst

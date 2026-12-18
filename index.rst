@@ -56,12 +56,12 @@ GNU Bash implementation manual
         Converts a given input ether amount to wei.
 
 
-.. [5]  |gas-transfer|_
+.. [6]  |gas-transfer|_
 
         Transfer gas from an address to another.
 
 
-.. [6]  |mkseed|_
+.. [7]  |mkseed|_
 
         Generates a standard twelve words seed phrase.
 
@@ -69,28 +69,37 @@ GNU Bash implementation manual
 Javascript implementation manual
 ==================================
 
-.. [1]  |evm-wallet|_
+.. [8]  |evm-wallet|_
 
         Ethereum Virtual Machine (EVM) compatible
         networks' cryptocurrency wallet.
 
+.. [9]  |block|_
 
-.. [2]  |block-number|_
+        Returns current block for a blockchain network.
+
+
+.. [9]  |block-number|_
 
         Returns current block number for a blockchain network.
 
 
-.. [3]  |eoa-fingerprint|_
+.. [10]  |eoa-fingerprint|_
 
         Returns the EOA fingerprint of a seed (the address)",
 
 
-.. [4]  |ether2wei|_
+.. [11]  |ether2wei|_
 
         Converts a given input ether amount to wei.
 
 
-.. [5]  |gas-transfer|_
+.. [12]  |gas-balance|_
+
+        Returns gas balance for an Ethereum External Owner Account (EOA).
+
+
+.. [13]  |gas-transfer|_
 
         Transfer gas from an address to another.
 
