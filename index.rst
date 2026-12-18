@@ -140,12 +140,17 @@ See also
 
 .. [20]  `LibEVM documentation`_
 
-        Library used by the wallet.
+         Library used by the wallet to interact with Ethereum.
 
 
-.. [21]  `LibEVM documentation`_
+.. [21]  `Crash Javascript documentation`_
 
-        Library used by the wallet.
+        Library used by the Javascript wallet implementation.
+
+
+.. [21]  `Crash Bash documentation`_
+
+        Library used by the GNU Bash wallet implementation.
 
 
 .. [22]  `EVM Wallet Github git repository`_
