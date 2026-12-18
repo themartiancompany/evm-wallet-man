@@ -138,6 +138,9 @@ build-man:
 	    -i \
 	    "$${_file}"; \
 	done; \
+	cp \
+	  "gas-balance.1" \
+	  "gas-level.1"; \
 	make \
 	  build-man-docutils
 
@@ -194,6 +197,16 @@ build-man-html:
 	  *".html" \
 	  *".css" \
 	  "build"; \
+	cp \
+	  "build/gas-balance.tags.html" \
+	  "build/gas-level.tags.html"; \
+	cp \
+	  "build/gas-balance.1.rst" \
+	  "build/gas-level.1.rst"; \
+	sed \
+	  "s|gas-balance|gas-level|g" \
+	  -i \
+	  "gas-level.tags.html"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
