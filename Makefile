@@ -206,7 +206,7 @@ build-man-html:
 	sed \
 	  "s|gas-balance|gas-level|g" \
 	  -i \
-	  "gas-level.tags.html"; \
+	  "build/gas-level.tags.html"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
