@@ -87,8 +87,58 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
+:man:`block`
+
+  Displays current block for an input blockchain network.
+
+
+:man:`block-number`
+
+  Returns current block number for a blockchain network.
+
+
+:man:`erc20-token-send`
+
+  Sends an amount of \*RC-20 token to an address
+  on an Ethereum Virtual Machine network.
+
+
 :man:`evm-wallet`
 
+  Ethereum Virtual Machine (EVM) compatible
+  networks' cryptocurrency wallet.
+
+
+:man:`eoa-fingerprint`
+
+  Returns the EOA fingerprint of a seed (the address)",
+
+
+:man:`gas-balance`
+
+  Returns gas balance for an Ethereum External Owner Account (EOA).
+
+
+:man:`gas-transfer`
+
+  Transfer gas from an address to another.
+
+
 :man:`mkseed`
+
+  Generates a twelve words BIP-39 seed phrase using
+  Ethers.
+
+
+:man:`evm-contract-call`
+
+  Runs smart contract functions as if they were
+  normal programs.
+
+
+:man:`evm-chains-info`
+
+  Program used by EVM Wallet to retrieve information
+  about blockchain networks.
 
 .. include:: variables.rst
