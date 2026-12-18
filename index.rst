@@ -138,17 +138,17 @@ See also
          password or seed phrase.
 
 
-.. [19]  `LibEVM documentation`_
-
-        Library used by the wallet.
-
-
 .. [20]  `LibEVM documentation`_
 
         Library used by the wallet.
 
 
-.. [21]  `EVM Wallet Github git repository`_
+.. [21]  `LibEVM documentation`_
+
+        Library used by the wallet.
+
+
+.. [22]  `EVM Wallet Github git repository`_
 
 
 Bugs
