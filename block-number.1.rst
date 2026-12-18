@@ -107,7 +107,21 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
+:man:`block`
+
+  Returns current block for a blockchain network.
+
+
+:man:`eoa-fingerprint`
+
+  Returns the EOA fingerprint of a seed (the address)",
+
+
 :man:`erc20-token-send`
+
+  Sends an amount of \*RC-20 token to an address
+  on an Ethereum Virtual Machine network.
+
 
 :man:`evm-wallet`
 
@@ -118,6 +132,11 @@ See also
 :man:`ether2wei`
 
   Converts a given input ether amount to wei.
+
+
+:man:`gas-balance`
+
+  Returns gas balance for an Ethereum External Owner Account (EOA).
 
 
 :man:`gas-transfer`

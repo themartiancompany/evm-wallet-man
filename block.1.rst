@@ -130,12 +130,32 @@ See also
 
   Returns current block number for a blockchain network.
 
+
+:man:`eoa-fingerprint`
+
+  Returns the EOA fingerprint of a seed (the address)",
+
+
 :man:`erc20-token-send`
+
+  Sends an amount of \*RC-20 token to an address
+  on an Ethereum Virtual Machine network.
+
 
 :man:`evm-wallet`
 
-  Ethereum Virtual Machine (EVM) compatible networks
-  wallet application.
+  Ethereum Virtual Machine (EVM) compatible
+  networks' cryptocurrency wallet.
+
+
+:man:`ether2wei`
+
+  Converts a given input ether amount to wei.
+
+
+:man:`gas-balance`
+
+  Returns gas balance for an Ethereum External Owner Account (EOA).
 
 
 :man:`gas-transfer`

@@ -84,56 +84,71 @@ Javascript implementation manual
 
 .. [10]  |block|_
 
-        Returns current block for a blockchain network.
+         Returns current block for a blockchain network.
 
 
 .. [11]  |block-number|_
 
-        Returns current block number for a blockchain network.
+         Returns current block number for a blockchain network.
 
 
 .. [12]  |eoa-fingerprint|_
 
-        Returns the EOA fingerprint of a seed (the address)",
+         Returns the EOA fingerprint of a seed (the address)",
 
 
-.. [13]  |ether2wei|_
+.. [13]  |erc20-token-send|_
 
-        Converts a given input ether amount to wei.
-
-
-.. [14]  |gas-balance|_
-
-        Returns gas balance for an Ethereum External Owner Account (EOA).
+         Sends an amount of \*RC-20 token to an address
+         on an Ethereum Virtual Machine network.
 
 
-.. [15]  |gas-transfer|_
+.. [14]  |ether2wei|_
 
-        Transfer gas from an address to another.
+         Converts a given input ether amount to wei.
+
+
+.. [15]  |gas-balance|_
+
+         Returns gas balance for an Ethereum External Owner Account (EOA).
+
+
+.. [16]  |gas-transfer|_
+
+         Transfer gas from an address to another.
 
 
 See also
 ============
 
-.. [16]  |evm-chains-info|_ manuals
+.. [17]  |evm-chains-info|_ manuals
 
-        Used to retrieve information about blockchain
-        networks.
+         Used to retrieve information about blockchain
+         networks.
 
-.. [17]  |evm-chains-info|_
 
-        Transfer gas from an address to another.
+.. [18]  |evm-contract-call|_
 
-.. [18]  `LibEVM documentation`_
+         Runs smart contract functions as if they were
+         normal programs.
 
-        Library used by the wallet.
+.. [19]  |key-gen|_
+
+         Generates a random binary key, an human readable
+         password or seed phrase.
+
 
 .. [19]  `LibEVM documentation`_
 
         Library used by the wallet.
 
 
-.. [20]  `EVM Wallet Github git repository`_
+.. [20]  `LibEVM documentation`_
+
+        Library used by the wallet.
+
+
+.. [21]  `EVM Wallet Github git repository`_
 
 
 Bugs

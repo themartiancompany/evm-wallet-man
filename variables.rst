@@ -29,6 +29,12 @@
 .. |evm-chains-info| replace:: **evm-chains-info**
 .. _evm-chains-info:
      https://evm-chains-info.man.humaninstrumentalityproject.org
+.. |evm-contract-call| replace:: **evm-contract-call**
+.. _evm-contract-call:
+     https://evm-contracts-tools.man.humaninstrumentalityproject.org/evm-contract-call.html
+.. |key-gen| replace:: **key-gen**
+.. _key-gen:
+     https://key-gen.man.humaninstrumentalityproject.org
 .. _LibEVM documentation:
      https://libevm.docs.humaninstrumentalityproject.org
 .. _EVM Wallet Github git repository:
