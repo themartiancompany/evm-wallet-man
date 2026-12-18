@@ -117,11 +117,6 @@ See also
   Returns current block number for a blockchain network.
 
 
-:man:`eoa-fingerprint`
-
-  Returns the EOA fingerprint of a seed (the address)",
-
-
 :man:`erc20-token-send`
 
   Sends an amount of \*RC-20 token to an address
@@ -153,6 +148,7 @@ See also
 
   Generates a twelve words BIP-39 seed phrase using
   Ethers.
+
 
 :man:`evm-contract-call`
 

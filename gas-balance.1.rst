@@ -129,13 +129,37 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
+:man:`block`
+
+  Displays current block for an input blockchain network.
+
+
+:man:`block-number`
+
+  Returns current block number for a blockchain network.
+
+
+:man:`erc20-token-send`
+
+  Sends an amount of \*RC-20 token to an address
+  on an Ethereum Virtual Machine network.
+
+
 :man:`evm-wallet`
 
   Ethereum Virtual Machine (EVM) compatible
   networks' cryptocurrency wallet.
 
 
-:man:`erc20-token-send`
+:man:`eoa-fingerprint`
+
+  Returns the EOA fingerprint of a seed (the address)",
+
+
+:man:`ether2wei`
+
+  Converts a given input ether amount to wei.
+
 
 :man:`gas-transfer`
 
@@ -148,17 +172,22 @@ See also
   Ethers.
 
 
-:man:`ether2wei`
+:man:`evm-contract-call`
 
-  Converts a given input ether amount to wei.
+  Runs smart contract functions as if they were
+  normal programs.
 
 
 :man:`evm-chains-info`
 
-:man:`evm-chains-explorers`
+  Program used by EVM Wallet to retrieve information
+  about blockchain networks.
 
-:man:`evm-contract-call`
 
 :man:`key-gen`
+
+  Generates a random binary key, an human readable
+  password or seed phrase.
+
 
 .. include:: variables.rst

@@ -62,13 +62,16 @@ Commands
 
   Retrieves information about specific items of single wallets.
 
+
 * :subcommand:`set` *wallet-name* *key* *value*
 
   Sets information about specific items of single wallets.
 
+
 * :subcommand:`list` *filter*
 
   Display contacts information for wallest respecting the filter.
+
 
 * :subcommand:`send` *address* *amount*
 
@@ -82,9 +85,11 @@ Get and set arguments
 
   Returns wallet address.
 
+
 * *balance*
 
   Returns balance for the wallet.
+
 
 * *seed*
 
@@ -235,14 +240,59 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-:man:`eoa-fingerprint`
+:man:`block`
+
+  Displays current block for an input blockchain network.
+
+
+:man:`block-number`
+
+  Returns current block number for a blockchain network.
+
+
 :man:`erc20-token-send`
-:man:`gas-transfer`
-:man:`mkseed`
+
+  Sends an amount of \*RC-20 token to an address
+  on an Ethereum Virtual Machine network.
+
+
 :man:`ether2wei`
-:man:`evm-chains-info`
-:man:`evm-chains-explorers`
+
+  Converts a given input ether amount to wei.
+
+
+:man:`gas-balance`
+
+  Returns gas balance for an Ethereum External Owner Account (EOA).
+
+
+:man:`gas-transfer`
+
+  Transfer gas from an address to another.
+
+
+:man:`mkseed`
+
+  Generates a twelve words BIP-39 seed phrase using
+  Ethers.
+
+
 :man:`evm-contract-call`
+
+  Runs smart contract functions as if they were
+  normal programs.
+
+
+:man:`evm-chains-info`
+
+  Program used by EVM Wallet to retrieve information
+  about blockchain networks.
+
+
 :man:`key-gen`
+
+  Generates a random binary key, an human readable
+  password or seed phrase.
+
 
 .. include:: variables.rst
