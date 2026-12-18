@@ -40,28 +40,35 @@ GNU Bash implementation manual
         Ethereum Virtual Machine (EVM) compatible
         networks' cryptocurrency wallet.
 
+.. [2]  |block|_
 
-.. [2]  |block-number|_
+        Returns current block for a blockchain network.
+
+
+.. [3]  |block-number|_
 
         Returns current block number for a blockchain network.
 
 
-.. [3]  |eoa-fingerprint|_
+.. [4]  |eoa-fingerprint|_
 
         Returns the EOA fingerprint of a seed (the address)",
 
 
-.. [4]  |ether2wei|_
+.. [5]  |ether2wei|_
 
         Converts a given input ether amount to wei.
 
+.. [6]  |gas-balance|_
 
-.. [6]  |gas-transfer|_
+        Returns gas balance for an Ethereum External Owner Account (EOA).
+
+.. [7]  |gas-transfer|_
 
         Transfer gas from an address to another.
 
 
-.. [7]  |mkseed|_
+.. [8]  |mkseed|_
 
         Generates a standard twelve words seed phrase.
 
@@ -69,37 +76,38 @@ GNU Bash implementation manual
 Javascript implementation manual
 ==================================
 
-.. [8]  |evm-wallet|_
+.. [9]  |evm-wallet|_
 
         Ethereum Virtual Machine (EVM) compatible
         networks' cryptocurrency wallet.
 
-.. [9]  |block|_
+
+.. [10]  |block|_
 
         Returns current block for a blockchain network.
 
 
-.. [9]  |block-number|_
+.. [11]  |block-number|_
 
         Returns current block number for a blockchain network.
 
 
-.. [10]  |eoa-fingerprint|_
+.. [12]  |eoa-fingerprint|_
 
         Returns the EOA fingerprint of a seed (the address)",
 
 
-.. [11]  |ether2wei|_
+.. [13]  |ether2wei|_
 
         Converts a given input ether amount to wei.
 
 
-.. [12]  |gas-balance|_
+.. [14]  |gas-balance|_
 
         Returns gas balance for an Ethereum External Owner Account (EOA).
 
 
-.. [13]  |gas-transfer|_
+.. [15]  |gas-transfer|_
 
         Transfer gas from an address to another.
 
@@ -107,34 +115,39 @@ Javascript implementation manual
 See also
 ============
 
-.. [5]  |evm-chains-info|_
+.. [16]  |evm-chains-info|_ manuals
 
         Used to retrieve information about blockchain
         networks.
 
-.. [5]  |evm-chains-info|_
+.. [17]  |evm-chains-info|_
 
         Transfer gas from an address to another.
 
-.. [7]  `LibEVM documentation`_
+.. [18]  `LibEVM documentation`_
 
         Library used by the wallet.
 
-.. [7]  `Ur documentation`_
+.. [19]  `LibEVM documentation`_
 
-        Ur application store documentation.
+        Library used by the wallet.
 
-.. [8]  `Ur Github git repository`_
+
+.. [20]  `EVM Wallet Github git repository`_
+
 
 Bugs
 =======
 
-https://github.com/themartiancompany/ur/-/issues
+https://github.com/themartiancompany/evm-wallet/-/issues
+
+https://github.com/themartiancompany/evm-wallet.js/-/issues
 
 
 Copyright
 ============
 
 Copyright Pellegrino Prevete. AGPL-3.0.
+
 
 .. include:: variables.rst

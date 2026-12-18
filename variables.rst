@@ -26,31 +26,14 @@
 .. |mkseed| replace:: **mkseed**
 .. _mkseed:
      insert.domain.here/mkseed.html
-.. |ur| replace:: **ur**
-.. _ur:
-     insert.domain.here/ur.html
-.. |ur-package-info| replace:: **ur-package-info**
-.. _ur-package-info:
-     insert.domain.here/ur-package-info.html
-.. |ur-packages| replace:: **ur-packages**
-.. _ur-packages:
-     insert.domain.here/ur-packages.html
-.. |ur-publishers| replace:: **ur-publishers**
-.. _ur-publishers:
-     insert.domain.here/ur-publishers.html
-.. |ur-purchase| replace:: **ur-purchase**
-.. _ur-purchase:
-     insert.domain.here/ur-purchase.html
-.. |pub| replace:: **pub**
-.. _pub:
-     https://github.com/themartiancompany/pub
 .. |evm-chains-info| replace:: **evm-chains-info**
 .. _evm-chains-info:
      https://evm-chains-info.man.humaninstrumentalityproject.org
 .. _LibEVM documentation:
      https://libevm.docs.humaninstrumentalityproject.org
-.. _ documentation:
-     https://libevm.docs.humaninstrumentalityproject.org
-     https://gitub.com/themartiancompany/ur-docs
-.. _Ur Github git repository:
-     https://github.com/themartiancompany/ur
+.. _EVM Wallet Github git repository:
+     https://github.com/themartiancompany/evm-wallet
+.. _Crash Bash documentation:
+     https://crash-bash.docs.humaninstrumentalityproject.org
+.. _Crash Javascript documentation:
+     https://crash-bash.docs.humaninstrumentalityproject.org
