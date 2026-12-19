@@ -29,6 +29,9 @@
 .. |erc20-token-send| replace:: **erc20-token-send**
 .. _erc20-token-send:
      https://erc20-tools.man.humaninstrumentalityproject.org/erc20-token-send.html
+.. |evm-deployer| replace:: **evm-deployer**
+.. _evm-deployer:
+     https://evm-deployer.man.humaninstrumentalityproject.org/evm-deployer.html
 .. |evm-chains-info| replace:: **evm-chains-info**
 .. _evm-chains-info:
      https://evm-chains-info.man.humaninstrumentalityproject.org

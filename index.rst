@@ -127,6 +127,11 @@ See also
          networks.
 
 
+.. [17]  |evm-deployer|_
+
+         To deploy contracts on blockchain networks.
+
+
 .. [18]  |evm-contract-call|_
 
          Runs smart contract functions as if they were
